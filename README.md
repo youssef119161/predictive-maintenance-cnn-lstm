@@ -17,3 +17,5 @@ Dataset : Backblaze Hard Drive Stats.
 Performance : Bonne détection des pannes malgré un fort déséquilibre des classes.
 
 Outils : Python, Pandas, TensorFlow/Keras, Scikit-learn.
+
+Données : Les données utilisées proviennent du dataset public de Backblaze (Hard Drive Stats). Vous pouvez les télécharger ici : https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data
